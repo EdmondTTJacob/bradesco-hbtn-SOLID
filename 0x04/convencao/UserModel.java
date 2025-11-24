@@ -1,0 +1,16 @@
+// classe users, representando nossa entidade
+
+class UserModel {
+
+    int IdUser;
+
+    String Descricao;
+
+    final static int IDADE_MINIMA = 18;
+
+
+// função que coleta todos os users
+
+    public getUsers() {return [];}
+
+}
